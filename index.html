@@ -1,0 +1,325 @@
+<head><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>body {display: flex; flex-direction: column; align-items: center; background-color:#091322 ; color: #fff;
+ min-height: 100vh; display: flex; flex-direction: column; font-family: "Inter", sans-sherif;}
+img{ display: block; margin: 15px auto; max-width: 350px}
+.colonne{display: inline-block; vertical-align: top; margin: 0 15px;}.car-card{text-align: center;}.colonne h2{font-size: 16px;}.colonne p{font-size: 14px;}
+#search{display: block; width: 100%; max-width: 420px; margin: 15px auto 25px; padding: 12px 20px; background-color: #050911; color: #ffff; border: 1px solid rgba(255,255,255,0.25); border-radius: 25px;
+outline: none;}#search:focus{border-color: #60a5fa;}.svj-img{mix-blend-mode: multiply; filter: contrast(1.15) brightness(1.05)}.footer{margin-top: auto; padding: 20px; opacity: 0.7;}
+.quick-tags button{rgba(255,255,255,0.12); border-radius: 20px; padding: 12px 20px; background-color: #050911; color: #fff; border: 1px solid rgba(255,255,255,0.25);}
+.quick-tags button:active{border-color: #60a5fa;}.colonne{text-align: left; width: 240px; vertical-align:top;}
+.hero{
+  text-align: center;
+  padding: 120px 20px 90px; /* grand espace en haut et en bas, sans bloquer tout l'ecran*/
+}
+.hero h1 {
+  font-size: 4.5rem;
+  margin-bottom: 14px;
+}
+.hero p{
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 1.15rem;
+}
+h1, h2 {
+  font-family: "Barlow Condensed", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.hidden-car {
+  display: none;
+}
+</style></head>
+<header class="hero">
+<h1>CAR INDEX</h1>
+<p>Dive into specs, power figures, and builds from the cars that stand out most</p>
+</header>
+<input type="text" id="search" placeholder="Search a car (e.g. : Bugatti Chiron)">
+<div class="quick-tags">
+    <button type="button">Lamborghini</button>
+    <button type="button">Ferrari</button>
+    <button type="button">Porsche</button>
+    <button type="button">Mercedes</button>
+    <button type="button">McLaren</button></div>
+<div class="car-card"><h2>Porsche 911 GT3 RS (992)
+<img src="Gt3_rs.jpg">
+<div class="colonne">
+<h2>The Engine</h2>
+<p>4.0L naturally aspired flat-6 (6-cylinder boxer), rear-mounted</p>
+<h2>Power</h2>
+<p>525 hp (518 hp a 8,500 rpm)</p></div>
+<div class="colonne">
+<h2>Torque</h2>
+<p>465 Nm a 6,300 rpm</p>
+<h2>Redline</h2>
+<p>9,000 rpm</p></div>
+<div class="colonne">
+<h2>Gearbox</h2>
+<p>7-speed PDK (dual-clutch), rear-wheel drive (RWD)</p>
+<h2>0-100 km/h</h2>
+<p>approx 3.2s</p>
+<h2>Top Speed (Vmax)</h2>
+<p>296 km/h</p></div>
+</div>
+<div class="car-container">
+<div class="car-card"><h2>Ferrari 488 pista</h2>
+<img src="pista-488.jpg" style="mix-blend-mode: screen;">
+<div class="colonne">
+<h2>The Engine</h2>
+<p>3.9L 90-degree twin-turbo V8 (3,902 cm<sup>3</sup>), mid-rear mounted</p>
+<h2>Power</h2>
+<p>720 hp (530 kW) a 8,000 rpm</p></div>
+<div class="colonne">
+<h2>Torque</h2>
+<p>770 Nm a 3,000 rpm</p>
+<h2>Redline</h2>
+<p>8,000 rpm</p></div>
+<div class="colonne">
+<h2>Gearbox</h2>
+<p>7-speed F1 dual-clutch, rear-wheel drive (RWD)</p>
+<h2>0-100 km/h</h2>
+<p>2.85 s</p>
+<h2>Top Speed (Vmax)</h2>
+<p>>340 km/h</p></div>
+</div>
+<div class="car-container">
+<div class="car-card"><h2>Lamborghini Aventador SVJ</h2>
+<img src="SVJV.jpg">
+<div class="colonne">
+<h2>The Engine</h2>
+<p>6.5L naturally aspired V12, mid-mounted</p>
+<h2>Power</h2>
+<p>770 hp (759 bhp / 566 kW) at 8,500 rpm</p></div>
+<div class="colonne">
+<h2>Torque</h2>
+<p>720 Nm at 6,750 rpm</p>
+<h2>Redline</h2>
+<p>8,500 rpm</p></div>
+<div class="colonne">
+<h2>Gearbox</h2>
+<p>7-speed ISR automated manual, all-wheel drive (AWD)</p>
+<h2>0-100 km/h</h2>
+<p>2.8 s</p>
+<h2>Top Speed (Vmax)</h2>
+<p>350+ km/h</p>
+</div>
+</div>
+<div class="car-card">
+  <h2>Bugatti Chiron</h2>
+  <img src="chiron.jpg" alt="Bugatti Chiron">
+  <div class="colonne">
+    <h2>The Engine</h2>
+    <p>8.0L W16 quad-turbocharged</p>
+    <h2>Power</h2>
+    <p>1,500 hp (1,103 kW) at 6,700 rpm</p>
+  </div>
+  <div class="colonne">
+    <h2>Torque</h2>
+    <p>1,600 Nm at 2,000–6,000 rpm</p>
+    <h2>Redline</h2>
+    <p>6,700 rpm</p>
+  </div>
+  <div class="colonne">
+    <h2>Gearbox</h2>
+    <p>7-speed DSG dual-clutch, AWD</p>
+    <h2>0-100 km/h</h2>
+    <p>2.4 s</p>
+    <h2>Top Speed (Vmax)</h2>
+    <p>420 km/h</p>
+  </div>
+</div>
+<div class="car-card">
+  <h2>BMW M3 Competition (G80)</h2>
+  <img src="M3.jpg" alt="BMW M3 Competition">
+  <div class="colonne">
+    <h2>The Engine</h2>
+    <p>3.0L inline-6 twin-turbocharged</p>
+    <h2>Power</h2>
+    <p>530 hp (390 kW) at 6,250 rpm</p>
+  </div>
+  <div class="colonne">
+    <h2>Torque</h2>
+    <p>650 Nm at 2,750–5,730 rpm</p>
+    <h2>Redline</h2>
+    <p>7,200 rpm</p>
+  </div>
+  <div class="colonne">
+    <h2>Gearbox</h2>
+    <p>8-speed M Steptronic automatic, AWD</p>
+    <h2>0-100 km/h</h2>
+    <p>3.5 s</p>
+    <h2>Top Speed (Vmax)</h2>
+    <p>250 km/h (290 km/h optional)</p>
+  </div>
+</div>
+
+<div class="car-card">
+  <h2>Aston Martin Valhalla</h2>
+  <img src="am-valhalla.jpg" alt="Aston Martin Valhalla">
+  <div class="colonne">
+    <h2>The Engine</h2>
+    <p>4.0L twin-turbo V8 + 3 electric motors (PHEV)</p>
+    <h2>Power</h2>
+    <p>1,079 PS (1,064 hp) combined</p>
+  </div>
+  <div class="colonne">
+    <h2>Torque</h2>
+    <p>1,100 Nm combined</p>
+    <h2>Redline</h2>
+    <p>N/A</p>
+  </div>
+  <div class="colonne">
+    <h2>Gearbox</h2>
+    <p>8-speed dual-clutch (DCT), AWD</p>
+    <h2>0-100 km/h</h2>
+    <p>2.5 s</p>
+    <h2>Top Speed (Vmax)</h2>
+    <p>350 km/h</p>
+  </div>
+</div>
+<div class="car-card">
+  <h2>Chevrolet Corvette C8 Z06</h2>
+  <img src="C8-Z06.png" alt="Chevrolet Corvette C8 Z06">
+  <div class="colonne">
+    <h2>The Engine</h2>
+    <p>5.5L naturally aspirated flat-plane crank V8</p>
+    <h2>Power</h2>
+    <p>670 hp (679 PS / 500 kW) at 8,400 rpm</p>
+  </div>
+  <div class="colonne">
+    <h2>Torque</h2>
+    <p>624 Nm at 6,300 rpm</p>
+    <h2>Redline</h2>
+    <p>8,600 rpm</p>
+  </div>
+  <div class="colonne">
+    <h2>Gearbox</h2>
+    <p>8-speed dual-clutch (DCT), RWD</p>
+    <h2>0-100 km/h</h2>
+    <p>2.6 s (0–60 mph)</p>
+    <h2>Top Speed (Vmax)</h2>
+    <p>322 km/h</p>
+  </div>
+</div>
+
+<div class="car-card">
+  <h2>Lamborghini Urus SE</h2>
+  <img src="urus.jpg" alt="Lamborghini Urus SE">
+  <div class="colonne">
+    <h2>The Engine</h2>
+    <p>4.0L twin-turbo V8 + electric motor (PHEV)</p>
+    <h2>Power</h2>
+    <p>800 hp (588 kW) at 6,000 rpm combined</p>
+  </div>
+  <div class="colonne">
+    <h2>Torque</h2>
+    <p>950 Nm at 1,750–5,750 rpm combined</p>
+    <h2>Redline</h2>
+    <p>6,800 rpm</p>
+  </div>
+  <div class="colonne">
+    <h2>Gearbox</h2>
+    <p>8-speed automatic, AWD</p>
+    <h2>0-100 km/h</h2>
+    <p>3.4 s</p>
+    <h2>Top Speed (Vmax)</h2>
+    <p>312 km/h</p>
+  </div>
+</div>
+
+<div class="car-card">
+  <h2>Mercedes-AMG G 63</h2>
+  <img src="class-g.jpg" alt="Mercedes-AMG G 63">
+  <div class="colonne">
+    <h2>The Engine</h2>
+    <p>4.0L twin-turbo V8 + mild-hybrid (MHEV)</p>
+    <h2>Power</h2>
+    <p>585 hp (430 kW) at 6,000 rpm</p>
+  </div>
+  <div class="colonne">
+    <h2>Torque</h2>
+    <p>850 Nm at 2,500 rpm</p>
+    <h2>Redline</h2>
+    <p>7,000 rpm</p>
+  </div>
+  <div class="colonne">
+    <h2>Gearbox</h2>
+    <p>9-speed automatic (AMG Speedshift TCT 9G), AWD</p>
+    <h2>0-100 km/h</h2>
+    <p>4.3–4.4 s</p>
+    <h2>Top Speed (Vmax)</h2>
+    <p>220 km/h</p>
+  </div>
+</div>
+<div class="car-card">
+  <h2>McLaren 750S</h2>
+  <img src="mclaren-750s.jpg" alt="Mclaren 750s">
+  <div class="colonne">
+    <h2>The Engine</h2>
+    <p>4.0L twin-turbo V8 (M840T)</p>
+    <h2>Power</h2>
+    <p>750 PS (740 bhp / 552 kW) at 7,500 rpm</p>
+  </div>
+  <div class="colonne">
+    <h2>Torque</h2>
+    <p>800 Nm (590 lb-ft)</p>
+    <h2>Redline</h2>
+    <p>8,500 rpm</p>
+  </div>
+  <div class="colonne">
+    <h2>Gearbox</h2>
+    <p>7-speed SSG sequential, RWD</p>
+    <h2>0-100 km/h</h2>
+    <p>2.8 s</p>
+    <h2>Top Speed (Vmax)</h2>
+    <p>332 km/h (206 mph)</p>
+  </div>
+</div>
+<div class="car-card hidden-car">
+    <h2>Alpine A110 R Ultime</h2>
+    <img src="" alt="Alpine A110 R Ultime">
+    <div class="colonne">
+        <h2>The Engine</h2>
+  <p>1.8L turbocharged inline-4 (4-cylinder), mid-rear mounted</p>
+  <h2>Power</h2>
+  <p>345 hp (340 hp / 325 hp on 98 RON)</p>
+</div>
+<div class="colonne"
+  <h2>Torque</h2>
+  <p>420 Nm at 3,200 rpm</p>
+  <h2>Gearbox</h2>
+  <p>6-speed dual-clutch (DW6), rear-wheel drive (RWD)</p>
+</div>
+<div class="colonne">
+  <h2>0-100 km/h</h2>
+  <p>3.8 s</p>
+  <h2>Top Speed</h2>
+  <p>285 km/h</p>
+</div>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+<footer class="footer">Car Index - Automotive specs & builds - By Maxence</footer>
+<script>const searchInput = document.getElementById("search") ;
+const carCards = document.querySelectorAll(".car-card") ;
+
+searchInput.addEventListener("input" , () => {
+const query = searchInput.value.toLowerCase() ;
+carCards.forEach((card) => {
+const text = card.textContent.toLowerCase() ;
+if (query === "") {
+  card.style.display = card.classList.contains("hidden-car") ? "none" : "";
+} else {
+card.style.display = text.includes(query) ? "" : "none";
+}
+}) ;
+});
+document.querySelectorAll(".quick-tags button").forEach((button) => {button.addEventListener("click", () => {
+searchInput.value=button.textContent; searchInput.dispatchEvent(new Event("input"));
+});
+});
+
+</script>
