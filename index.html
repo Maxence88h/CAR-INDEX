@@ -1,6 +1,7 @@
 <head><link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>body {display: flex; flex-direction: column; align-items: center; background-color:#091322 ; color: #fff;
  min-height: 100vh; display: flex; flex-direction: column; font-family: "Inter", sans-sherif;}
 img{ display: block; margin: 15px auto; max-width: 350px}
@@ -8,7 +9,8 @@ img{ display: block; margin: 15px auto; max-width: 350px}
 #search{display: block; width: 100%; max-width: 420px; margin: 15px auto 25px; padding: 12px 20px; background-color: #050911; color: #ffff; border: 1px solid rgba(255,255,255,0.25); border-radius: 25px;
 outline: none;}#search:focus{border-color: #60a5fa;}.svj-img{mix-blend-mode: multiply; filter: contrast(1.15) brightness(1.05)}.footer{margin-top: auto; padding: 20px; opacity: 0.7;}
 .quick-tags button{rgba(255,255,255,0.12); border-radius: 20px; padding: 12px 20px; background-color: #050911; color: #fff; border: 1px solid rgba(255,255,255,0.25);}
-.quick-tags button:active{border-color: #60a5fa;}.colonne{text-align: left; width: 240px; vertical-align:top;}
+.quick-tags button:active{border-color: #60a5fa;}.colonne { display: inline-block; vertical-align: top; width: 220px; margin: 0 16px 16px;text-align: center;
+}
 .hero{
   text-align: center;
   padding: 120px 20px 90px; /* grand espace en haut et en bas, sans bloquer tout l'ecran*/
@@ -29,6 +31,8 @@ h1, h2 {
 }
 .hidden-car {
   display: none;
+}
+@media (max-width: 600px) { .hero h1 { font-size: 2.4rem;} .hero { padding: 60px 15px 40px; } .colonne { display: block; width: 100%; max-width: 100%; margim: 10px 0;}
 }
 </style></head>
 <header class="hero">
